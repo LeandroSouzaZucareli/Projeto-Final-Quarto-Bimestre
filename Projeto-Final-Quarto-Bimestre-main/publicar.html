@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Plataforma - Publicar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <button class="btn-logout" type="button" onclick="window.location.href='index.html'">🔒 Sair</button>
+  </div>
+  <div class="page-container">
+    <h1>📝 Cadastro de Produtos</h1>
+    <p>Preencha os dados para cadastrar um novo produto no estoque.</p>
+    <form id="form-cadastro-produto" style="margin-bottom:24px;">
+      <div style="margin-bottom:12px;">
+        <label for="nome-produto">Nome do Produto:</label><br>
+        <input type="text" id="nome-produto" name="nome-produto" required style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+      </div>
+      <div style="margin-bottom:12px;">
+        <label for="categoria-produto">Categoria:</label><br>
+        <select id="categoria-produto" name="categoria-produto" required style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+          <option value="">-- selecione --</option>
+        </select>
+      </div>
+      <div style="margin-bottom:12px;">
+        <label for="descricao-produto">Descrição:</label><br>
+        <input type="text" id="descricao-produto" name="descricao-produto" style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+      </div>
+      <div style="margin-bottom:12px;">
+        <label for="preco-produto">Preço (R$):</label><br>
+        <input type="number" step="0.01" id="preco-produto" name="preco-produto" required style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+      </div>
+      <div style="margin-bottom:12px;">
+        <label for="minimo-produto">Estoque Mínimo:</label><br>
+        <input type="number" id="minimo-produto" name="minimo-produto" min="0" value="0" style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+      </div>
+      <div style="margin-bottom:12px;">
+        <label for="quantidade-produto">Quantidade:</label><br>
+        <input type="number" id="quantidade-produto" name="quantidade-produto" min="1" required style="width:60%;padding:8px;border-radius:6px;border:1px solid #c3aed6;">
+      </div>
+      <button type="submit">Cadastrar Produto</button>
+    </form>
+    <button onclick="window.location.href='dashboard.html'">⬅ Voltar</button>
+    <div id="mensagem-cadastro" style="margin-top:16px;"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

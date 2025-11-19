@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Plataforma - Estoque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <button class="btn-logout" type="button" onclick="window.location.href='index.html'">🔒 Sair</button>
+  </div>
+  <div class="page-container">
+    <h1>📦 Página de Estoque</h1>
+    <p>Aqui você vai gerenciar os produtos e o estoque.</p>
+  <button type="button" onclick="window.location.href='dashboard.html'">⬅ Voltar</button>
+    <button id="btn-categorias" type="button" aria-expanded="false">Abrir Categorias</button>
+    <div id="submenu-categorias" class="hidden" style="margin-top:16px;">
+      <button type="button" class="categoria-btn" data-categoria="acougue">Açougue</button>
+      <button type="button" class="categoria-btn" data-categoria="limpeza">Limpeza</button>
+      <button type="button" class="categoria-btn" data-categoria="padaria">Padaria</button>
+      <button type="button" class="categoria-btn" data-categoria="bebidas">Bebidas</button>
+    </div>
+    <div id="produtos-categoria" style="margin-top:24px;"></div>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
