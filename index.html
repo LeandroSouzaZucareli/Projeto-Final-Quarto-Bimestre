@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Plataforma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container" role="main" aria-label="Área de login">
+    <img src="logo.jpeg" alt="Logo da empresa ServerON" style="display:block;margin:0 auto 18px auto;max-width:110px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.10);" tabindex="0">
+    <h2 style="color:#0057b8;font-family:'Segoe UI',Arial,sans-serif;font-size:2rem;letter-spacing:1px;margin-bottom:18px;">Acesse sua conta</h2>
+    <form id="loginForm" aria-label="Formulário de login">
+      <div class="input-group">
+        <label for="username" style="color:#0057b8;font-weight:600;letter-spacing:0.5px;">Usuário</label>
+        <input type="text" id="username" name="username" required aria-required="true" tabindex="0" style="font-size:1.1rem;">
+      </div>
+      <div class="input-group">
+        <label for="password" style="color:#0057b8;font-weight:600;letter-spacing:0.5px;">Senha</label>
+        <input type="password" id="password" name="password" required aria-required="true" tabindex="0" style="font-size:1.1rem;">
+      </div>
+      <button type="submit" style="background:#0057b8;color:#fff;font-size:1.1rem;letter-spacing:1px;">Entrar</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

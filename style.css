@@ -1,0 +1,192 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo da página (tema escuro azul/pretos) */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #071428, #072a4a);
+  color: #e6eef8;
+}
+
+/* Container do login */
+.login-container {
+  background: linear-gradient(180deg, rgba(11,37,64,0.9), rgba(3,18,33,0.9));
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+  width: 360px;
+  text-align: center;
+}
+
+/* Título */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #dbe9ff;
+}
+
+/* Grupos de inputs */
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #bfcfe6;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c3aed6;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #0b3d91;
+  box-shadow: 0 0 6px rgba(11,61,145,0.18);
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0b3d91; /* azul escuro */
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #061c3d; /* hover mais escuro */
+}
+
+
+
+
+
+
+
+/* ===== Dashboard ===== */
+.dashboard-container {
+  text-align: center;
+  padding: 50px;
+  color: #e6eef8;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 10px;
+}
+
+.btn-group {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-group button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #0b3d91;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-group button:hover {
+  background: #061c3d;
+}
+
+
+
+
+
+/* ===== Outras Páginas ===== */
+.page-container {
+  text-align: center;
+  padding: 70px 20px 40px; /* espaço para topbar */
+  color: #e6eef8;
+}
+
+.page-container button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0b3d91;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.page-container button:hover {
+  background: #061c3d;
+}
+
+/* Topbar */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: linear-gradient(90deg, #031226, #092b4b);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 18px;
+  z-index: 999;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.topbar .btn-logout {
+  background: transparent;
+  color: #e6eef8;
+  border: 1px solid rgba(230,238,248,0.08);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.topbar .btn-logout:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+/* Utility: hidden element */
+.hidden {
+  display: none !important;
+}
+
+/* Produtos (estoque) */
+.produto-item {
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 12px;
+  margin: 8px auto;
+  max-width: 720px;
+  border-radius: 8px;
+  background: #fff;
+  text-align: left;
+}
+
