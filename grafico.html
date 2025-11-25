@@ -13,7 +13,18 @@
     <h1>📊 Página de Gráficos</h1>
     <p>Aqui você poderá visualizar os relatórios em gráficos.</p>
     <button onclick="window.location.href='dashboard.html'">⬅ Voltar</button>
+    <div style="margin-top:18px; background:#fff; padding:16px; border-radius:8px;">
+      <h2>Vendas por Categoria</h2>
+      <div style="margin-bottom:10px; display:flex; gap:12px; align-items:center;">
+        <label style="font-size:14px;color:#222;">Mostrar todas as lojas</label>
+        <input id="show-all-lojas" type="checkbox" title="Mostrar todas as lojas no gráfico" />
+        <small style="color:#444;">(marque para listar todas as lojas sem agrupar em 'Outros')</small>
+      </div>
+      <canvas id="grafico-vendas" width="800" height="400"></canvas>
+    </div>
   </div>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

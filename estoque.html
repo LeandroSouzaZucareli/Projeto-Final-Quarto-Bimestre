@@ -22,6 +22,24 @@
     </div>
     <div id="produtos-categoria" style="margin-top:24px;"></div>
   </div>
+
+  <!-- Modal de Venda -->
+  <div id="modal-venda" class="hidden" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);z-index:9999;">
+    <div style="background:#fff;padding:18px;border-radius:8px;min-width:300px;box-shadow:0 6px 20px rgba(0,0,0,0.2);">
+      <h3 style="margin-top:0">Registrar Venda</h3>
+      <form id="form-venda">
+        <input type="hidden" id="venda-produto-id" name="produto_id">
+        <div style="margin-bottom:8px;">
+          <label for="venda-quantidade">Quantidade</label><br>
+          <input id="venda-quantidade" name="quantidade" type="number" min="1" value="1" style="width:100%;padding:8px;margin-top:6px;" />
+        </div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px;">
+          <button type="button" id="btn-cancelar-venda" style="background:#ddd;border:0;padding:8px 12px;border-radius:6px;">Cancelar</button>
+          <button type="submit" style="background:#0b3d91;color:#fff;border:0;padding:8px 12px;border-radius:6px;">Confirmar</button>
+        </div>
+      </form>
+    </div>
+  </div>
 </body>
 <script src="script.js"></script>
 </html>

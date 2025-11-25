@@ -1,7 +1,7 @@
 <?php
 // DB config for XAMPP (adjust if you changed MySQL credentials)
 $host = '127.0.0.1';
-$db   = 'serverON'; // atualizado para novo nome do banco
+$db   = 'serveron'; // atualizado para novo nome do banco (conforme phpMyAdmin)
 $user = 'root';
 $pass = '';
 $charset = 'utf8mb4';

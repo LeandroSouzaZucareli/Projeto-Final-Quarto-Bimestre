@@ -26,6 +26,17 @@ body {
   text-align: center;
 }
 
+/* Logo maior e responsiva (utilize imagem sem fundo com apenas letras) */
+.logo {
+  display: block;
+  margin: 0 auto 18px auto;
+  max-width: 48px; /* reduzido levemente para ficar menor */
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.10);
+}
+
 /* Título */
 .login-container h2 {
   margin-bottom: 20px;
